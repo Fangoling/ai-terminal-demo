@@ -1,0 +1,5 @@
+openssl s_client -connect google.com:443 -showcerts
+
+openssl s_client -connect openai.com:443 -showcerts
+
+openssl s_client -connect openai.com:443 -showcerts
